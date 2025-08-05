@@ -1,0 +1,26 @@
+.footer {
+  background: linear-gradient(90deg, #ffe259, #ffa751); /* yellow-orange gradient */
+  font-family: 'Segoe UI', sans-serif;
+  color: #333;
+  position: relative;
+  bottom: 0;
+  width: 100%;
+  z-index: 999;
+  box-shadow: 0 -2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.footer-brand {
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+.footer-link {
+  color: #333;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.footer-link:hover {
+  color: #000;
+}

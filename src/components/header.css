@@ -1,0 +1,30 @@
+.header-navbar {
+  
+  background: linear-gradient(90deg, #ffe259, #ffa751); /* yellow-orange gradient */
+  padding: 0.8rem 1rem;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.brand-name {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #333;
+  transition: color 0.3s;
+}
+
+.brand-name:hover {
+  color: #000;
+}
+
+.nav-link {
+  margin-right: 1rem;
+  font-weight: 500;
+  color: #181818 !important;
+  transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+  color: #000 !important;
+}
+
+
