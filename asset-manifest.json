@@ -1,0 +1,19 @@
+{
+  "files": {
+    "main.css": "/React-LMS/static/css/main.3736c171.css",
+    "main.js": "/React-LMS/static/js/main.5dee254b.js",
+    "static/js/453.a1758e8a.chunk.js": "/React-LMS/static/js/453.a1758e8a.chunk.js",
+    "static/media/headerlogo.png": "/React-LMS/static/media/headerlogo.9f08f35099300850186e.png",
+    "static/media/bootstrap-icons.woff?": "/React-LMS/static/media/bootstrap-icons.1295669cd4e305c97f2c.woff",
+    "static/media/bootstrap-icons.woff2?": "/React-LMS/static/media/bootstrap-icons.92ea18a81d737146ff04.woff2",
+    "static/media/sql.png": "/React-LMS/static/media/sql.b108363eb78a57ccc318.png",
+    "index.html": "/React-LMS/index.html",
+    "main.3736c171.css.map": "/React-LMS/static/css/main.3736c171.css.map",
+    "main.5dee254b.js.map": "/React-LMS/static/js/main.5dee254b.js.map",
+    "453.a1758e8a.chunk.js.map": "/React-LMS/static/js/453.a1758e8a.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.3736c171.css",
+    "static/js/main.5dee254b.js"
+  ]
+}
